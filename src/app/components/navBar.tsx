@@ -10,13 +10,13 @@ const NavBar: React.FC = () => {
       <div className="container mx-auto p-5">
         <nav className="flex items-center justify-between">
           <div className="flex items-center space-x-2">
-            <div className="w-14 h-14 bg-red-600 rounded-full flex items-center justify-center overflow-hidden">
+            <div className="w-14 h-14 rounded-full flex items-center justify-center overflow-hidden">
               <Image
-                src="/img/logo-club.png"
+                src="/img/logo-rouge.png"
                 alt="Logo Club TT"
                 width={56}
                 height={56}
-                className="object-cover"
+                className="object-cover scale-125"
               />
             </div>
             <span className="font-bold text-lg md:text-2xl text-gray-900">

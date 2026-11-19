@@ -66,12 +66,12 @@ export default function RespActivity() {
           <ActivityMembersCard
             icon={Facebook}
             title="Mise à jour de la page Facebook"
-            name="Nicolas MANGEAT"
+            name="Antoine BARBE"
           />
           <ActivityMembersCard
             icon={Instagram}
             title="Mise à jour de la page Instagram"
-            name="Claire BREVETTI"
+            name="Antoine BARBE"
           />
           <ActivityMembersCard
             icon={UsersRound}
